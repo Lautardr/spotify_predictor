@@ -1,1 +1,6 @@
-TP 4 Phase II du Projet  (Exploration  Préparation).pdf
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+*.pdf
+*.docx
+.DS_Store
