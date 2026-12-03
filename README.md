@@ -63,4 +63,7 @@ README.md           # ce fichier
 
 ## Auteurs
 
-Auteurs : ...
+Auteurs : 
+@Lautardr Romain Lautard
+@GregoireMoncet GregoireMoncet
+@TomGlv TomGlv
