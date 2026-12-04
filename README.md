@@ -6,6 +6,7 @@ Projet de data mining, Bachelor IA ECE, mené selon la méthode **CRISP-DM**.
 ## Dataset
 
 - **Source :** [Billboard Hot 100 & Spotify Audio Features (Kaggle)](https://www.kaggle.com/datasets/luthfimuthathohirin/billboard-hot-100-spotify-audio-features)
+- **Origine des données :** classements Billboard Hot 100 et caractéristiques audio Spotify compilés par Sean Miller (data.world), republiés par [TidyTuesday (septembre 2021)](https://rfordatascience.github.io/tidytuesday/data/2021/2021-09-14/readme.html). La version Kaggle y ajoute 3 000 lignes artificielles après mai 2021 et des colonnes générées automatiquement, retirées dans le notebook.
 - **Période réelle utilisée :** août 1958 à mai 2021
 - **Taille finale :** 29 383 titres (une ligne par chanson), 68 variables explicatives
 - **Variable cible :** `weeks_on_chart`, le nombre de semaines dans le classement (médiane 10, moyenne 11,2). C'est une **régression**.
@@ -62,4 +63,7 @@ README.md           # ce fichier
 
 ## Auteurs
 
-Auteurs : ...
+Auteurs : 
+@Lautardr Romain Lautard
+@GregoireMoncet GregoireMoncet
+@TomGlv TomGlv
